@@ -1,7 +1,3 @@
-<p align="left">
-  <img src="docs/logo.png" alt="AskDB Logo" width="72" />
-</p>
-
 # AskDB
 
 **Ask plain-English questions to a PostgreSQL database and get verified answers, generated SQL, and live results — safely.**
