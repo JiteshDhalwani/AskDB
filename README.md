@@ -1,6 +1,22 @@
+<p align="left">
+  <img src="docs/logo.png" alt="AskDB Logo" width="72" />
+</p>
+
 # AskDB
 
-**Self-Correcting Natural Language-to-SQL Copilot** built with **Django**, **Django REST Framework**, **PostgreSQL (`pgvector`)**, **LangGraph**, and **Redis**.
+**Ask plain-English questions to a PostgreSQL database and get verified answers, generated SQL, and live results — safely.**
+
+Built with **Django**, **Django REST Framework**, **PostgreSQL (`pgvector`)**, **LangGraph**, and **Redis**.
+
+<p align="center">
+  <img src="docs/demo.gif" alt="AskDB Demo — Natural language query, formatted SQL, Redis cache hit, history log, and SQL injection guardrail" width="100%" />
+</p>
+
+> *Walkthrough above: live schema explorer → plain-English question to formatted answer & results table → syntax-highlighted PostgreSQL query → 5ms Redis cache hit → audit history → `DROP TABLE` prompt injection blocked by guardrails.*
+
+---
+
+## How It Works
 
 Users ask plain-English analytics questions against a seeded e-commerce database. AskDB retrieves relevant table schemas and few-shot SQL examples using `pgvector`, generates a read-only PostgreSQL query with Gemini structured outputs, validates it with `sqlparse`, executes it on a restricted read-only PostgreSQL role, automatically retries with the database error if SQL fails (up to 3 times), and summarizes the results.
 
@@ -41,6 +57,7 @@ flowchart TD
 
 ```text
 AskDB/
+├── docs/                       # Logo and README demo GIF
 ├── docker-compose.yml          # Postgres (pgvector) + Redis for Docker users
 ├── requirements.txt
 ├── .env.example
