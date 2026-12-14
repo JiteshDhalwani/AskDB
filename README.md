@@ -5,10 +5,18 @@
 Built with **Django**, **Django REST Framework**, **PostgreSQL (`pgvector`)**, **LangGraph**, and **Redis**.
 
 <p align="center">
-  <img src="docs/demo.gif" alt="AskDB Demo — Natural language query, formatted SQL, Redis cache hit, history log, and SQL injection guardrail" width="100%" />
+  <img src="docs/demo.gif" alt="AskDB — Natural language question converted through pgvector RAG, Gemini SQL, and read-only guardrails into verified results" width="100%" />
 </p>
 
-> *Walkthrough above: live schema explorer → plain-English question to formatted answer & results table → syntax-highlighted PostgreSQL query → 5ms Redis cache hit → audit history → `DROP TABLE` prompt injection blocked by guardrails.*
+<details>
+<summary><strong>View live workbench screenshots</strong> (Results table & SQL injection guardrail)</summary>
+<br />
+
+| Analytics Query & Results | Prompt-Injection Guardrail Blocked |
+| :---: | :---: |
+| ![AskDB Workbench Results](docs/screenshot-workbench.png) | ![AskDB Guardrail Blocked](docs/screenshot-guardrail.png) |
+
+</details>
 
 ---
 
